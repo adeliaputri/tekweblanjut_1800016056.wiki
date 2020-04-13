@@ -131,6 +131,7 @@ Keempat, tambahkan modul Form pada app.module.ts. Buka file tersebut dan sesuaik
 ![57](https://user-images.githubusercontent.com/62319506/79146501-b58ea600-7dec-11ea-9d88-cc09587824be.jpg)
 BAGIAN MENGHAPUS DATA
 Bagian ini sudah ada diatas tentang penjelasannya. 
+![Menghapus data](https://user-images.githubusercontent.com/62319506/79146567-c93a0c80-7dec-11ea-9ce2-aecab69ef3c7.jpg)
 ![53](https://user-images.githubusercontent.com/62319506/79146487-b1fb1f00-7dec-11ea-9d1b-e310bc89923a.jpg)
 BAGIAN MENAMPILKAN DATA 
 -	Membuka detail alamat dieksekusi oleh perintah (click)="detailAlamat(item)". Parameter item merupakan object yang didalamnya terdapat data-data alamat (nama, email, hp, dll).
@@ -152,9 +153,9 @@ Tampilan setelah melakukan penambahan data
 ![59](https://user-images.githubusercontent.com/62319506/79146508-b7f10000-7dec-11ea-93a6-74c6956faeb6.jpg)
 Mendistribusikan Aplikasi ke Website
 ![60](https://user-images.githubusercontent.com/62319506/79146510-b9222d00-7dec-11ea-836a-7c0834070a20.JPG)
-
-![build](https://user-images.githubusercontent.com/62319506/79146548-c63f1c00-7dec-11ea-84d3-7369af9179da.jpg)
+Perintah tersebut akan menciptakan folder dist pada proyek Angular. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
+![folder build](https://user-images.githubusercontent.com/62319506/79146564-c8a17600-7dec-11ea-9a11-c0dd0a8f90f4.jpg)
 ![buka lewat buku-alamat](https://user-images.githubusercontent.com/62319506/79146552-c6d7b280-7dec-11ea-9dc9-cfec2b67a510.jpg)
 
-![folder build](https://user-images.githubusercontent.com/62319506/79146564-c8a17600-7dec-11ea-9a11-c0dd0a8f90f4.jpg)
-![Menghapus data](https://user-images.githubusercontent.com/62319506/79146567-c93a0c80-7dec-11ea-9ce2-aecab69ef3c7.jpg)
+
+
