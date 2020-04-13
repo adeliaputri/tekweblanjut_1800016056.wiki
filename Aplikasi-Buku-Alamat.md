@@ -1,5 +1,8 @@
 Welcome to the tekweblanjut_1800016056 wiki!
-Membuat Aplikasi Buku-Alamat Menggunakan Angular 
+
+
+
+## Membuat Aplikasi Buku-Alamat Menggunakan Angular 
 Untuk membuat aplikasi buku-alamat ini kita membutuhkan beberapa software pendukung seperti Node-js + npm, Xampp, Angular, dan pastinya notepad++ atau visual code dan sejenisnya.
 Langkah-langkah untuk membuat aplikasi buku-alamat ini yaitu 
 1.	Pastikan semua software sudah terinstall.
@@ -15,7 +18,7 @@ Langkah-langkah untuk membuat aplikasi buku-alamat ini yaitu
 ![4](https://user-images.githubusercontent.com/62319506/79146593-cfc88400-7dec-11ea-9718-53765609f63e.jpg)
 8.	Apabila localhost sedang berjalan atau aktif . maka untuk keluar atau memberhentikan prosesnya silahkan tekan ctrl + c. dan pilih y (yang berarti yes)
 ![5](https://user-images.githubusercontent.com/62319506/79146600-d0f9b100-7dec-11ea-871a-db6244e57a3d.jpg)
-MEMASANG TEMPLATE 
+### **MEMASANG TEMPLATE** 
 9.	Masukkan perintah ng add @angular/material
 10.	 Pilih tamplate desain tamplate yang akan dipilih untuk tampilan aplikasi buku-alamat, setelah itu tamplate akan melakukan (installing), jangan di close apabila sedang melakukan penginstallan
 ![6](https://user-images.githubusercontent.com/62319506/79146602-d2c37480-7dec-11ea-8f0a-f94db7ed6f49.jpg)
@@ -23,12 +26,14 @@ MEMASANG TEMPLATE
 ![7](https://user-images.githubusercontent.com/62319506/79146608-d3f4a180-7dec-11ea-963b-9b76efff79d1.jpg)
 12.	Gambar dibawah ini merupakan tampilan tamplate yang berhasil diinstall 
 ![8](https://user-images.githubusercontent.com/62319506/79146609-d48d3800-7dec-11ea-847f-5f5aa96284c8.jpg)
-Menerapkan Tamplate dalam aplikasi 
+### **Menerapkan Tamplate dalam aplikasi**
 13.	Memasukkan modul komponen Material Desain kedalam modul app.module.ts
 ![10](https://user-images.githubusercontent.com/62319506/79146617-d6ef9200-7dec-11ea-89a5-6b8ce7c47d6c.jpg)
 14.	Memasukkan komponen desain pada app.component.html
 ![9](https://user-images.githubusercontent.com/62319506/79146613-d5be6500-7dec-11ea-9465-89eec0a543fd.jpg)
-MEMBUAT TOOLBAR 
+
+### **MEMBUAT TOOLBAR**
+
 15.	Tambahkan CSS pada file app.component.css dengan kode berikut ini:
 ![11](https://user-images.githubusercontent.com/62319506/79146619-d820bf00-7dec-11ea-82bd-27bce6e413cb.jpg)
 16.	Selanjutnya menambahkan komponen button pada app.module.ts
@@ -86,7 +91,6 @@ MEMBUAT DIALOG KONFIRMASI HAPUS DATA
 ![36](https://user-images.githubusercontent.com/62319506/79146767-11f1c580-7ded-11ea-8edb-41663a99b299.jpg)
 33.	Kemudian Menambahkan DialogKonfirmasiComponent pada atribut yang diperlukan seperti pada file app.component.ts, app.module.ts, dan melakukan pengeditan dibagian file dialog-konfimasi.component dengan ekstensi ts, html. Gambar dibawah ini merupakan contoh kode yang diperlukan pada saat pengeditan
 ![37](https://user-images.githubusercontent.com/62319506/79146410-97c14100-7dec-11ea-9099-6b8ba35c18b1.jpg)
-
 ![38](https://user-images.githubusercontent.com/62319506/79146422-9b54c800-7dec-11ea-83f8-d517bf1aee66.jpg)
 ![39](https://user-images.githubusercontent.com/62319506/79146431-9d1e8b80-7dec-11ea-900b-7de05057ef2d.jpg)
 ![40](https://user-images.githubusercontent.com/62319506/79146434-9e4fb880-7dec-11ea-9450-899d07868aa3.jpg)
