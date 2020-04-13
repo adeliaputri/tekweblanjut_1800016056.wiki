@@ -40,8 +40,10 @@ Langkah-langkah untuk membuat aplikasi buku-alamat ini yaitu
 ![12](https://user-images.githubusercontent.com/62319506/79146622-d951ec00-7dec-11ea-92ab-ae694e20205c.jpg)
 17.	Kemudian menambahkan nama (Tambah Alamat) pada button tersebut 
 ![13](https://user-images.githubusercontent.com/62319506/79146630-dc4cdc80-7dec-11ea-9bac-f9d1ebeb8b6c.jpg)
-MEMBUAT CARD  DAFTAR ALAMAT
+### **MEMBUAT CARD  DAFTAR ALAMAT**
+
 Card daftar alamat digunakan untuk menampilkan data alamat. Komponen yang dugunakan adalah Card, List, Icon, dan Button.
+
 18.	Tambahkan komponen card, icon, dan list  (contohnya terdapat pada gambar ) pada app.module.ts 
 ![14](https://user-images.githubusercontent.com/62319506/79146636-de16a000-7dec-11ea-8a1f-8f8863619dd4.jpg)
 19.	Membuat desain card pada app.component.html..
@@ -50,19 +52,19 @@ Card daftar alamat digunakan untuk menampilkan data alamat. Komponen yang duguna
 ![16](https://user-images.githubusercontent.com/62319506/79146643-e2db5400-7dec-11ea-8c52-6ed5c8f41fdc.jpg)
 21.     Tambahkan css.container pada app.component.css. contohnya pada gambar dibawah ini . 
 ![17](https://user-images.githubusercontent.com/62319506/79146649-e53dae00-7dec-11ea-9355-d4f675eca34b.jpg)
-## Maka akan terlihat hasil  seperti ini setelah penambahan gambar
+** Maka akan terlihat hasil  seperti ini setelah penambahan gambar**
 ![18](https://user-images.githubusercontent.com/62319506/79146654-e8389e80-7dec-11ea-86b1-3ab1e0c9b5f9.jpg)
 
-MEMBUAT LIST MENU
+### **MEMBUAT LIST MENU**
+
 22.	Selanjutnya membuat list ( detail, edit, delete ) . 
 23.	Tambahkan komponen MatMenuModule pada file app.module.ts
-
 ![19](https://user-images.githubusercontent.com/62319506/79146663-ea9af880-7dec-11ea-9251-6ad1612ea800.jpg)
 24.	Kemudian tambahkan bagian detail, edit, delete pada b
 ![20](https://user-images.githubusercontent.com/62319506/79146666-ecfd5280-7dec-11ea-8974-96c32c30f14a.jpg)
 25.	Maka tampilannya akan menjadi seperti gambar dibawah ini 
 ![21](https://user-images.githubusercontent.com/62319506/79146669-ef5fac80-7dec-11ea-9860-2365e318b470.jpg)
-MEMBUAT DIALOG PENAMBAHAN ALAMAT 
+### **MEMBUAT DIALOG PENAMBAHAN ALAMAT** 
 26.	Menambahkan MatDialog, MatFormField, dan MatInput pada app.module.ts
 ![22](https://user-images.githubusercontent.com/62319506/79146674-f090d980-7dec-11ea-94ff-5dfa49cdeae5.jpg)
 27.	Selanjutnya hal terpenting adalah membuat folder atau component tambah-alamat dengan cara memasukkan perintah ng generate component tambah-alamat. Maka secara otomatis folder atau file tersebut akan terbuat
@@ -78,7 +80,8 @@ MEMBUAT DIALOG PENAMBAHAN ALAMAT
 ![27](https://user-images.githubusercontent.com/62319506/79146699-f8e91480-7dec-11ea-897b-1d9ff7f1e11c.jpg)
 ![28](https://user-images.githubusercontent.com/62319506/79146713-fd153200-7dec-11ea-93ad-d30ea18b275f.jpg)
 ![30](https://user-images.githubusercontent.com/62319506/79146727-02727c80-7ded-11ea-86ef-ba42b09af7e1.jpg)
-MEMBUAT DIALOG DETAIL ALAMAT
+### **MEMBUAT DIALOG DETAIL ALAMAT**
+
 30.	Masukkan perintah ng generate component detail-alamat
 ![31](https://user-images.githubusercontent.com/62319506/79146729-043c4000-7ded-11ea-9f6a-7d67eb184c80.jpg)
 31.	Tambahkan kode pada component detail-alamat.component.html, dan pastikan pada app.module.ts sudah dimasukkan import terhadap DetailAlamatComponent dibagian EntryComponent. Gambar dibawah ini merupakan contoh kode apa saja yang dapat dimasukkan pada bagian pembuatan detail alamat 
@@ -86,7 +89,7 @@ MEMBUAT DIALOG DETAIL ALAMAT
 ![33](https://user-images.githubusercontent.com/62319506/79146742-08685d80-7ded-11ea-8882-f7ace48ed1d8.jpg)
 ![34](https://user-images.githubusercontent.com/62319506/79146750-0b634e00-7ded-11ea-8295-3378aa4c520e.jpg)
 ![35](https://user-images.githubusercontent.com/62319506/79146759-0f8f6b80-7ded-11ea-8e18-942bdb90b659.jpg)
-MEMBUAT DIALOG KONFIRMASI HAPUS DATA
+### **MEMBUAT DIALOG KONFIRMASI HAPUS DATA**
 32.	Masukkan perintah ng g c dialog-konfirmasi  pada CMD 
 ![36](https://user-images.githubusercontent.com/62319506/79146767-11f1c580-7ded-11ea-8edb-41663a99b299.jpg)
 33.	Kemudian Menambahkan DialogKonfirmasiComponent pada atribut yang diperlukan seperti pada file app.component.ts, app.module.ts, dan melakukan pengeditan dibagian file dialog-konfimasi.component dengan ekstensi ts, html. Gambar dibawah ini merupakan contoh kode yang diperlukan pada saat pengeditan
@@ -94,8 +97,10 @@ MEMBUAT DIALOG KONFIRMASI HAPUS DATA
 ![38](https://user-images.githubusercontent.com/62319506/79146422-9b54c800-7dec-11ea-83f8-d517bf1aee66.jpg)
 ![39](https://user-images.githubusercontent.com/62319506/79146431-9d1e8b80-7dec-11ea-900b-7de05057ef2d.jpg)
 ![40](https://user-images.githubusercontent.com/62319506/79146434-9e4fb880-7dec-11ea-9450-899d07868aa3.jpg)
-MEMBUAT API MENGGUNAKAN CODEIGNITER
+### **MEMBUAT API MENGGUNAKAN CODEIGNITER**
+
  	API (Application Programming Interface) ini digunakan untuk media komunikasi antara aplikasi Angular dengan database. Hal ini dilakukan karena Angular tidak dapat berkomunikasi secara langsung dengan SQL database yang ada pada server. API bertugas untuk mengambil, menyimpan, memperbarui, atau menghapus data dari database jika ada permintaan dari aplikasi angular untuk kemudian memberikan respon kepada aplikasi Angular tentang permintaan yang dikirim. 
+
 34.	Pastikan kita sudah mendownload API. Masukkan folder API tersebut pada folder xampp – htdoc. 
 ![41](https://user-images.githubusercontent.com/62319506/79146436-9f80e580-7dec-11ea-84ec-3ce3e1f2b171.jpg)
 35.	Kemudian buka XAMPP . Aktifkan bagian apache , dan MySQL
@@ -110,17 +115,20 @@ MEMBUAT API MENGGUNAKAN CODEIGNITER
 Fungsi tersebut memanggil this.api yang sudah dibuat pada tahap 4. Service yang dipanggil pada fungsi tersebut adalah fungsi status() yang memanggil data dari server http://localhost/rest-api/index.php/api/status.
 Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan gambar berikut:
 ![47](https://user-images.githubusercontent.com/62319506/79146461-a90a4d80-7dec-11ea-9ffb-ab5368efa0b6.jpg)
-Menampilkan Data Server
+### **Menampilkan Data Server**
+
 Pertama, Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat.
 Setelah itu, kita perlu menyediakan Data pada API Codeigniter agar API yang kita buat dapat membaca data yang tersimpan dalam Mysql database maka perlu dilakukan pengaturan koneksi database pada Codeigniter. Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama. Lihatlah contohnya pada gambar dibawah ini 
 ![PHP](https://user-images.githubusercontent.com/62319506/79146574-ca6b3980-7dec-11ea-89c0-dbd0c9d61e68.jpg)
+
 Jika berhasil melakukan penampilan data maka dibagian network – data akan terlihat data yang telah kita masukkan atau insert pada mysql. Gambar dibawah ini merupakan hasilnya. segmen data adalah nama fungsi pada class Api. Pola yang sama berlaku untuk metode HTTP detail, edit, dan delete.
 ![DATABASE](https://user-images.githubusercontent.com/62319506/79146558-c7704900-7dec-11ea-9506-fabf79620b91.jpg)
-Tampilan data bases yang berhasil dibuat 
+**Tampilan data bases yang berhasil dibuat **
 ![52](https://user-images.githubusercontent.com/62319506/79146482-b0315b80-7dec-11ea-8e93-6f7c1186c9f6.jpg)
-Menampilkan Data pada Aplikasi Angular
+### **Menampilkan Data pada Aplikasi Angular**
 39.	lakukan pengeditan kode agar dapat melakukan penambahan data, memperbaharui data (edit), dan menghapus data
-BAGIAN MENAMBAHKAN DATA BARU
+### **BAGIAN MENAMBAHKAN DATA BARU**
+
 Pertama, buka kembali file api.service.ts, tambahkan Fungsi simpan(data), fungsi ini akan mengirimkan data ke server dengan metode POST. Data tersebut akan diterima oleh aplikasi API Codeigniter melalui fungsi data_post() pada Class Api.php.
 ![61](https://user-images.githubusercontent.com/62319506/79146511-b9bac380-7dec-11ea-9bb1-bbac918a2545.jpg)
 Kedua, buka file tambah-alamat.component.ts. tambahkan ApiService digunakan untuk mengakses service yang menghubungkan aplikasi Angular dengan API Codeigniter yang terapat pada server. MatDialogRef digunakan untuk menutup dialog setelah data berhasil disimpan oleh fungsi simpan(data).
@@ -133,23 +141,27 @@ Keempat, tambahkan modul Form pada app.module.ts. Buka file tersebut dan sesuaik
 ![55](https://user-images.githubusercontent.com/62319506/79146495-b3c4e280-7dec-11ea-8073-0e9f95d8fe8f.jpg)
 ![56](https://user-images.githubusercontent.com/62319506/79146497-b4f60f80-7dec-11ea-99c2-0ad78034ccb5.jpg)
 ![57](https://user-images.githubusercontent.com/62319506/79146501-b58ea600-7dec-11ea-9d88-cc09587824be.jpg)
-BAGIAN MENGHAPUS DATA
+### **BAGIAN MENGHAPUS DATA**
+
 Bagian ini sudah ada diatas tentang penjelasannya. 
 ![Menghapus data](https://user-images.githubusercontent.com/62319506/79146567-c93a0c80-7dec-11ea-9ce2-aecab69ef3c7.jpg)
 ![53](https://user-images.githubusercontent.com/62319506/79146487-b1fb1f00-7dec-11ea-9d1b-e310bc89923a.jpg)
-BAGIAN MENAMPILKAN DATA 
+### **BAGIAN MENAMPILKAN DATA** 
+
 -	Membuka detail alamat dieksekusi oleh perintah (click)="detailAlamat(item)". Parameter item merupakan object yang didalamnya terdapat data-data alamat (nama, email, hp, dll).
 Pertama, sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html.
 ![65(edit)](https://user-images.githubusercontent.com/62319506/79146529-bfb0a480-7dec-11ea-8c0c-a1ea7e9ae875.jpg)
+
 Membuka detail alamat dieksekusi oleh perintah (click)="detailAlamat(item)". Parameter item merupakan object yang didalamnya terdapat data-data alamat (nama, email, hp, dll).
 Kedua, buka file app.component.ts dan sesuaikan kode dengan kode berikut
 ![66](https://user-images.githubusercontent.com/62319506/79146533-c17a6800-7dec-11ea-98b1-2269d4860645.jpg)
+
 Atribut data:item pada object dialogRef akan mengirimkan data item ke komponen dialog detail data.
 Ketiga, buka file detail-alamat.component.ts dan sesuaikan kode menjadi seperti berikut:
 ![67](https://user-images.githubusercontent.com/62319506/79146538-c3442b80-7dec-11ea-9eb4-2cd6601af360.jpg)
 keempat, buka file detail-alamat.component.html dan sesuaikan kode menjadi seperti berikut ini:
 ![68](https://user-images.githubusercontent.com/62319506/79146541-c4755880-7dec-11ea-831e-30f12cf4dac9.jpg)
-Tampilan detail
+**Tampilan detail**
 ![58](https://user-images.githubusercontent.com/62319506/79146504-b6bfd300-7dec-11ea-8830-3992519ac61c.jpg)
 40.	kita akan menampilkan data yang tersedia pada API pada daftar alamat yang sudah kita buat sebelumnya di aplikasi Angular. 
 ![54](https://user-images.githubusercontent.com/62319506/79146489-b293b580-7dec-11ea-94f6-e295d48bbeef.jpg)
