@@ -177,5 +177,8 @@ Perintah tersebut akan menciptakan folder dist pada proyek Angular. Pastikan nam
 **Tampilan jika membuka lewat localhost/buku-alamat**
 ![buka lewat buku-alamat](https://user-images.githubusercontent.com/62319506/79146552-c6d7b280-7dec-11ea-9dc9-cfec2b67a510.jpg)
 
+CATATAN SELAMA PEMBUATAN APLIKASI BUKU ALAMAT
+sering terjadi error pada file app.component.ts, app.component.html, dan tambah-alamat.component, hal ini terjadi karena banyaknya kesalahan penulisan. error juga terjadi ketika dilakukannya penambahan alamat yang hanya bisa dilakukan apabila penambahan data dari MySQL, ternyata ada kesalahan antara penulisan, jadi penulisan pada sebuah fungsi harus sama pada setiap komponent sehingga apabila funsgi itu dipanggil, ia dapat bekerja.
+kendala terberat pada pembuatan aplikasi buku-alamat ini adalah menyinkronkan antara setiap pembaharuan dengan kode-kode atau file-file yang terkait  
 
 
