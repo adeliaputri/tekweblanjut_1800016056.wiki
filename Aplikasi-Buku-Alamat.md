@@ -165,7 +165,7 @@ keempat, buka file detail-alamat.component.html dan sesuaikan kode menjadi seper
 **Tampilan detail**
 ![58](https://user-images.githubusercontent.com/62319506/79146504-b6bfd300-7dec-11ea-8830-3992519ac61c.jpg)
 40.	kita akan menampilkan data yang tersedia pada API pada daftar alamat yang sudah kita buat sebelumnya di aplikasi Angular. 
-![54](https://user-images.githubusercontent.com/62319506/79146489-b293b580-7dec-11ea-94f6-e295d48bbeef.jpg)
+![54(1)](https://user-images.githubusercontent.com/62319506/79154327-8c284700-7df9-11ea-8e66-787ffb1a3bdb.jpg)
 Tampilan setelah melakukan penambahan data
 ![59](https://user-images.githubusercontent.com/62319506/79146508-b7f10000-7dec-11ea-93a6-74c6956faeb6.jpg)
 
