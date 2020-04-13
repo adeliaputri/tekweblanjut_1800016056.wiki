@@ -1,4 +1,4 @@
-Welcome to the tekweblanjut_1800016056 wiki!
+Welcome to the tekweblanjut_1800016056 ( Adelia Putri) wiki!
 
 
 
@@ -171,9 +171,10 @@ Tampilan setelah melakukan penambahan data
 
 ### **Mendistribusikan Aplikasi ke Website**
 ![60](https://user-images.githubusercontent.com/62319506/79146510-b9222d00-7dec-11ea-836a-7c0834070a20.JPG)
+
 Perintah tersebut akan menciptakan folder dist pada proyek Angular. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
 ![folder build](https://user-images.githubusercontent.com/62319506/79146564-c8a17600-7dec-11ea-9a11-c0dd0a8f90f4.jpg)
-Tampilan jika membuka lewat localhost/buku-alamat
+**Tampilan jika membuka lewat localhost/buku-alamat**
 ![buka lewat buku-alamat](https://user-images.githubusercontent.com/62319506/79146552-c6d7b280-7dec-11ea-9dc9-cfec2b67a510.jpg)
 
 
