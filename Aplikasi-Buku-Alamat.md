@@ -161,16 +161,19 @@ Ketiga, buka file detail-alamat.component.ts dan sesuaikan kode menjadi seperti 
 ![67](https://user-images.githubusercontent.com/62319506/79146538-c3442b80-7dec-11ea-9eb4-2cd6601af360.jpg)
 keempat, buka file detail-alamat.component.html dan sesuaikan kode menjadi seperti berikut ini:
 ![68](https://user-images.githubusercontent.com/62319506/79146541-c4755880-7dec-11ea-831e-30f12cf4dac9.jpg)
+
 **Tampilan detail**
 ![58](https://user-images.githubusercontent.com/62319506/79146504-b6bfd300-7dec-11ea-8830-3992519ac61c.jpg)
 40.	kita akan menampilkan data yang tersedia pada API pada daftar alamat yang sudah kita buat sebelumnya di aplikasi Angular. 
 ![54](https://user-images.githubusercontent.com/62319506/79146489-b293b580-7dec-11ea-94f6-e295d48bbeef.jpg)
 Tampilan setelah melakukan penambahan data
 ![59](https://user-images.githubusercontent.com/62319506/79146508-b7f10000-7dec-11ea-93a6-74c6956faeb6.jpg)
-Mendistribusikan Aplikasi ke Website
+
+### **Mendistribusikan Aplikasi ke Website**
 ![60](https://user-images.githubusercontent.com/62319506/79146510-b9222d00-7dec-11ea-836a-7c0834070a20.JPG)
 Perintah tersebut akan menciptakan folder dist pada proyek Angular. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
 ![folder build](https://user-images.githubusercontent.com/62319506/79146564-c8a17600-7dec-11ea-9a11-c0dd0a8f90f4.jpg)
+Tampilan jika membuka lewat localhost/buku-alamat
 ![buka lewat buku-alamat](https://user-images.githubusercontent.com/62319506/79146552-c6d7b280-7dec-11ea-9dc9-cfec2b67a510.jpg)
 
 
